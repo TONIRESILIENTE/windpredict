@@ -1,5 +1,14 @@
 # 🌬️ WindPredict Hub — Monitoramento Térmico de Turbinas Eólicas
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
+---
+
+
 Sistema industrial desenvolvido em arquitetura de microsserviços para monitoramento em tempo real e detecção preditiva de anomalias térmicas em multiplicadoras (gearboxes) de turbinas eólicas. O projeto utiliza engenharia de software moderna para simular sensores SCADA e processar diagnósticos através de um motor analítico robusto.
 
 ---

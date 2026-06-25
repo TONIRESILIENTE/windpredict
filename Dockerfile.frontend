@@ -1,0 +1,14 @@
+FROM python:3.13-slim
+
+WORKDIR /app
+
+# Instala as dependências (vamos aproveitar o mesmo requirements.txt)
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt streamlit
+
+COPY . .
+
+EXPOSE 8501
+
+# Comando para rodar o Streamlit
+CMD ["streamlit", "run", "src/frontend.py", "--server.port=8501", "--server.address=0.0.0.0"]

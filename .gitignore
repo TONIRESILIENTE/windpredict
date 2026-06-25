@@ -1,0 +1,19 @@
+# Ambiente Virtual
+.venv/
+env/
+ENV/
+
+# Caches do Python e Compilação
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Variáveis de Ambiente (Segurança - Contém passwords/tokens futuros)
+.env
+.env.local
+
+# Ficheiros do Sistema Operativo
+.DS_Store
+Thumbs.db

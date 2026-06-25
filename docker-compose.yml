@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  # Serviço 1: O Backend (Sua API FastAPI)
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    container_name: windpredict_backend
+    # O "túnel" que espelha seu código local dentro do contêiner
+    volumes:
+      - .:/app
+    networks:
+      - wind_network
+
+  # Serviço 2: O Frontend (Seu Painel Streamlit)
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "8501:8501"
+    container_name: windpredict_frontend
+    depends_on:
+      - backend
+    # O "túnel" para você ver as mudanças de design na hora
+    volumes:
+      - .:/app
+    networks:
+      - wind_network
+
+networks:
+  wind_network:
+    driver: bridge

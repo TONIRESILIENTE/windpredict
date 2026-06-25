@@ -34,6 +34,7 @@ O projeto foi desenhado utilizando boas práticas de DevOps, isolamento de ambie
 
 ## 📂 Estrutura do Projeto
 
+```
 
 windpredict/
 ├── src/
@@ -48,6 +49,8 @@ windpredict/
 ├── docker-compose.yml   # Orquestrador dos microsserviços e volumes
 ├── requirements.txt     # Dependências de produção do projeto
 └── .gitignore           # Filtro de arquivos para versionamento
+
+```
 
 ---
 
